@@ -1,0 +1,10 @@
+.build/
+.xcodebuild/
+.swiftpm/
+TextGrabber.iconset/
+TextGrabber.icns
+generate_icon.swift
+*.xcuserstate
+xcuserdata/
+DerivedData/
+TextGrabber.app/

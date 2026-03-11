@@ -1,0 +1,368 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		A10000 /* TextGrabberApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10000; };
+		A10001 /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10001; };
+		A10002 /* MenuBarView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10002; };
+		A10003 /* GlobalHotKeyManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10003; };
+		A10004 /* SelectionOverlayWindow.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10004; };
+		A10005 /* SelectionOverlayView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10005; };
+		A10006 /* ScreenCaptureManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10006; };
+		A10007 /* SelectionCoordinator.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10007; };
+		A10008 /* TextRecognitionService.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10008; };
+		A10009 /* BarcodeDetectionService.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10009; };
+		A10010 /* TextToSpeechService.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10010; };
+		A10011 /* ClipboardManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10011; };
+		A10012 /* PermissionsManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10012; };
+		A10013 /* NotificationManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10013; };
+		A10014 /* PreferencesView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10014; };
+		A10015 /* GeneralPreferencesView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10015; };
+		A10016 /* OCRPreferencesView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10016; };
+		A10020 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = B10020; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		B10000 /* TextGrabberApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TextGrabberApp.swift; sourceTree = "<group>"; };
+		B10001 /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
+		B10002 /* MenuBarView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MenuBarView.swift; sourceTree = "<group>"; };
+		B10003 /* GlobalHotKeyManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GlobalHotKeyManager.swift; sourceTree = "<group>"; };
+		B10004 /* SelectionOverlayWindow.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SelectionOverlayWindow.swift; sourceTree = "<group>"; };
+		B10005 /* SelectionOverlayView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SelectionOverlayView.swift; sourceTree = "<group>"; };
+		B10006 /* ScreenCaptureManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ScreenCaptureManager.swift; sourceTree = "<group>"; };
+		B10007 /* SelectionCoordinator.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SelectionCoordinator.swift; sourceTree = "<group>"; };
+		B10008 /* TextRecognitionService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TextRecognitionService.swift; sourceTree = "<group>"; };
+		B10009 /* BarcodeDetectionService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BarcodeDetectionService.swift; sourceTree = "<group>"; };
+		B10010 /* TextToSpeechService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TextToSpeechService.swift; sourceTree = "<group>"; };
+		B10011 /* ClipboardManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ClipboardManager.swift; sourceTree = "<group>"; };
+		B10012 /* PermissionsManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PermissionsManager.swift; sourceTree = "<group>"; };
+		B10013 /* NotificationManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NotificationManager.swift; sourceTree = "<group>"; };
+		B10014 /* PreferencesView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PreferencesView.swift; sourceTree = "<group>"; };
+		B10015 /* GeneralPreferencesView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GeneralPreferencesView.swift; sourceTree = "<group>"; };
+		B10016 /* OCRPreferencesView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OCRPreferencesView.swift; sourceTree = "<group>"; };
+		B10020 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		B10021 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		B10022 /* TextGrabber.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = TextGrabber.entitlements; sourceTree = "<group>"; };
+		P10000 /* TextGrabber.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = TextGrabber.app; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		F10000 = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		G10000 = {
+			isa = PBXGroup;
+			children = (
+				G10001 /* TextGrabber */,
+				G10099 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		G10001 /* TextGrabber */ = {
+			isa = PBXGroup;
+			children = (
+				B10021 /* Info.plist */,
+				B10022 /* TextGrabber.entitlements */,
+				B10020 /* Assets.xcassets */,
+				G10002 /* App */,
+				G10003 /* MenuBar */,
+				G10004 /* HotKey */,
+				G10005 /* Capture */,
+				G10006 /* OCR */,
+				G10007 /* Speech */,
+				G10008 /* Utilities */,
+				G10009 /* Preferences */,
+			);
+			path = TextGrabber;
+			sourceTree = "<group>";
+		};
+		G10002 /* App */ = {
+			isa = PBXGroup;
+			children = (
+				B10000 /* TextGrabberApp.swift */,
+				B10001 /* AppDelegate.swift */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		G10003 /* MenuBar */ = {
+			isa = PBXGroup;
+			children = (
+				B10002 /* MenuBarView.swift */,
+			);
+			path = MenuBar;
+			sourceTree = "<group>";
+		};
+		G10004 /* HotKey */ = {
+			isa = PBXGroup;
+			children = (
+				B10003 /* GlobalHotKeyManager.swift */,
+			);
+			path = HotKey;
+			sourceTree = "<group>";
+		};
+		G10005 /* Capture */ = {
+			isa = PBXGroup;
+			children = (
+				B10004 /* SelectionOverlayWindow.swift */,
+				B10005 /* SelectionOverlayView.swift */,
+				B10006 /* ScreenCaptureManager.swift */,
+				B10007 /* SelectionCoordinator.swift */,
+			);
+			path = Capture;
+			sourceTree = "<group>";
+		};
+		G10006 /* OCR */ = {
+			isa = PBXGroup;
+			children = (
+				B10008 /* TextRecognitionService.swift */,
+				B10009 /* BarcodeDetectionService.swift */,
+			);
+			path = OCR;
+			sourceTree = "<group>";
+		};
+		G10007 /* Speech */ = {
+			isa = PBXGroup;
+			children = (
+				B10010 /* TextToSpeechService.swift */,
+			);
+			path = Speech;
+			sourceTree = "<group>";
+		};
+		G10008 /* Utilities */ = {
+			isa = PBXGroup;
+			children = (
+				B10011 /* ClipboardManager.swift */,
+				B10012 /* PermissionsManager.swift */,
+				B10013 /* NotificationManager.swift */,
+			);
+			path = Utilities;
+			sourceTree = "<group>";
+		};
+		G10009 /* Preferences */ = {
+			isa = PBXGroup;
+			children = (
+				B10014 /* PreferencesView.swift */,
+				B10015 /* GeneralPreferencesView.swift */,
+				B10016 /* OCRPreferencesView.swift */,
+			);
+			path = Preferences;
+			sourceTree = "<group>";
+		};
+		G10099 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				P10000 /* TextGrabber.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		T10000 /* TextGrabber */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = C10002;
+			buildPhases = (
+				S10000 /* Sources */,
+				F10000 /* Frameworks */,
+				R10000 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = TextGrabber;
+			productName = TextGrabber;
+			productReference = P10000;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		PR1000 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1500;
+				LastUpgradeCheck = 1500;
+			};
+			buildConfigurationList = C10000;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = G10000;
+			productRefGroup = G10099;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				T10000 /* TextGrabber */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		R10000 = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A10020 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		S10000 = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A10000 /* TextGrabberApp.swift in Sources */,
+				A10001 /* AppDelegate.swift in Sources */,
+				A10002 /* MenuBarView.swift in Sources */,
+				A10003 /* GlobalHotKeyManager.swift in Sources */,
+				A10004 /* SelectionOverlayWindow.swift in Sources */,
+				A10005 /* SelectionOverlayView.swift in Sources */,
+				A10006 /* ScreenCaptureManager.swift in Sources */,
+				A10007 /* SelectionCoordinator.swift in Sources */,
+				A10008 /* TextRecognitionService.swift in Sources */,
+				A10009 /* BarcodeDetectionService.swift in Sources */,
+				A10010 /* TextToSpeechService.swift in Sources */,
+				A10011 /* ClipboardManager.swift in Sources */,
+				A10012 /* PermissionsManager.swift in Sources */,
+				A10013 /* NotificationManager.swift in Sources */,
+				A10014 /* PreferencesView.swift in Sources */,
+				A10015 /* GeneralPreferencesView.swift in Sources */,
+				A10016 /* OCRPreferencesView.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		C10D00 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = macosx;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		C10R00 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				SDKROOT = macosx;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		C10D01 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "Apple Development";
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				ENABLE_HARDENED_RUNTIME = NO;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = TextGrabber/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.textgrabber.app;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		C10R01 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "Apple Development";
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				ENABLE_HARDENED_RUNTIME = NO;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = TextGrabber/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.textgrabber.app;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		C10000 /* Build configuration list for PBXProject */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				C10D00 /* Debug */,
+				C10R00 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		C10002 /* Build configuration list for PBXNativeTarget */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				C10D01 /* Debug */,
+				C10R01 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+
+	};
+	rootObject = PR1000 /* Project object */;
+}
